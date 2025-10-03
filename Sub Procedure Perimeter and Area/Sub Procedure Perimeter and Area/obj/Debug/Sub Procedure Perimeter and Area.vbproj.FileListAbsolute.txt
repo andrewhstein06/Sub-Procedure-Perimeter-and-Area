@@ -1,0 +1,13 @@
+G:\Sub Procedure Perimeter and Area\Sub Procedure Perimeter and Area\bin\Debug\Sub Procedure Perimeter and Area.exe.config
+G:\Sub Procedure Perimeter and Area\Sub Procedure Perimeter and Area\bin\Debug\Sub Procedure Perimeter and Area.exe
+G:\Sub Procedure Perimeter and Area\Sub Procedure Perimeter and Area\bin\Debug\Sub Procedure Perimeter and Area.pdb
+G:\Sub Procedure Perimeter and Area\Sub Procedure Perimeter and Area\bin\Debug\Sub Procedure Perimeter and Area.xml
+G:\Sub Procedure Perimeter and Area\Sub Procedure Perimeter and Area\obj\Debug\Sub Procedure Perimeter and Area.vbprojAssemblyReference.cache
+G:\Sub Procedure Perimeter and Area\Sub Procedure Perimeter and Area\obj\Debug\Sub_Procedure_Perimeter_and_Area.Form1.resources
+G:\Sub Procedure Perimeter and Area\Sub Procedure Perimeter and Area\obj\Debug\Sub_Procedure_Perimeter_and_Area.Resources.resources
+G:\Sub Procedure Perimeter and Area\Sub Procedure Perimeter and Area\obj\Debug\Sub_Procedure_Perimeter_and_Area.SplashScreen1.resources
+G:\Sub Procedure Perimeter and Area\Sub Procedure Perimeter and Area\obj\Debug\Sub Procedure Perimeter and Area.vbproj.GenerateResource.cache
+G:\Sub Procedure Perimeter and Area\Sub Procedure Perimeter and Area\obj\Debug\Sub Procedure Perimeter and Area.vbproj.CoreCompileInputs.cache
+G:\Sub Procedure Perimeter and Area\Sub Procedure Perimeter and Area\obj\Debug\Sub Procedure Perimeter and Area.exe
+G:\Sub Procedure Perimeter and Area\Sub Procedure Perimeter and Area\obj\Debug\Sub Procedure Perimeter and Area.xml
+G:\Sub Procedure Perimeter and Area\Sub Procedure Perimeter and Area\obj\Debug\Sub Procedure Perimeter and Area.pdb
